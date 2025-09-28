@@ -1,0 +1,1 @@
+<!-- home -->{% extends 'base.html' %}{% block content %}<div class='card p-3'><h1>{% if lang=='he' %}ברוכים הבאים{% elif lang=='ru' %}Добро пожаловать{% else %}Welcome{% endif %}</h1><p>{% if lang=='he' %}כלים פיננסיים לחינוך הדור הצעיר{% else %}Financial tools for young people{% endif %}</p><a class='btn btn-primary' href='/game_advanced'>Run simulator</a></div>{% endblock %}

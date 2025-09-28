@@ -1,0 +1,6 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+body { background: #f4fbfb; color:#0b3d3d; }
+.navbar { background: linear-gradient(90deg,#0b7486,#2bb3a3); }
+.card { border-radius:12px; box-shadow: 0 2px 8px rgba(11,61,61,0.08); }
+.dir-rtl { direction: rtl; }
+footer { margin-top:30px; font-size:0.9rem; color:#666; }
